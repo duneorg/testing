@@ -36,4 +36,5 @@ jobs:
       version: ${{ needs.publish.outputs.version }}
     permissions:
       contents: read
+      pull-requests: read
       issues: write
